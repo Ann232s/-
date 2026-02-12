@@ -16,9 +16,9 @@ Computers DB 30,'Apple       '
 Rezult    DB 12 Dup(?),'$'
 Buf       DB 3,3 Dup(?)
 Price     DB ?
-Mes       DB 'Њ аЄЁ б в Є®© жҐ­®© ­Ґв!$'
+Mes       DB 'РњР°СЂРєРё СЃ С‚Р°РєРѕР№ С†РµРЅРѕР№ РЅРµС‚!$'
 Eter      DB 10,13,'$'
-Podskaz   DB '‚ўҐ¤ЁвҐ жҐ­г Є®¬ЇмовҐа : $'
+Podskaz   DB 'Р’РІРµРґРёС‚Рµ С†РµРЅСѓ РєРѕРјРїСЊСЋС‚РµСЂР°: $'
 
 main proc near
 mov ah,09
@@ -71,4 +71,5 @@ int 21h
 ret
 main endp
 nata ends
+
 end begin
